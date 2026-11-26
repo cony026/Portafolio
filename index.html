@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Constanza Navarro | Portafolio</title>
+  <meta name="description" content="Portafolio de Constanza Navarro Andrade, estudiante de Ingeniería Civil en Informática y Telecomunicaciones. Desarrollo de software, redes, análisis de datos y ciberseguridad.">
+  <meta name="theme-color" content="#0a0e14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#inicio" class="logo">cony<span>@portafolio</span>:~$</a>
+    <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav id="menu">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <p class="prompt">&gt; whoami</p>
+      <h1>Constanza Navarro <span class="accent">Andrade</span></h1>
+      <p class="typing"><span id="typed"></span><span class="cursor">▍</span></p>
+      <p class="lead">Estudiante de Ingeniería Civil en Informática y Telecomunicaciones. Me interesan el desarrollo de software, las redes y la seguridad informática.</p>
+      <div class="cta">
+        <a class="btn primary" href="#proyectos">Ver proyectos</a>
+        <a class="btn" href="CV-Constanza-Navarro.pdf" download>Descargar CV</a>
+        <a class="btn" href="#contacto">Contacto</a>
+      </div>
+    </section>
+
+    <section id="sobre-mi">
+      <h2><span class="hash">#</span> Sobre mí</h2>
+      <div class="about">
+        <p>Soy estudiante de sexto semestre en la Universidad Finis Terrae, en Santiago de Chile, con formación sólida en desarrollo de software, análisis de datos y redes de comunicaciones.</p>
+        <p>Antes de la universidad trabajé en el sector de la salud, donde adquirí experiencia práctica en centralización de documentación laboral, cumplimiento normativo y apoyo operativo. Eso me dejó un enfoque analítico y metódico.</p>
+        <p>Trabajo bien en equipo, me gusta resolver problemas y optimizar procesos con tecnología.</p>
+      </div>
+      <ul class="facts">
+        <li><b>Ubicación</b> Santiago, Chile</li>
+        <li><b>Universidad</b> Finis Terrae</li>
+        <li><b>Semestre</b> 6.º, en curso</li>
+        <li><b>Idiomas</b> Español nativo, inglés intermedio/técnico</li>
+      </ul>
+    </section>
+
+    <section id="habilidades">
+      <h2><span class="hash">#</span> Habilidades</h2>
+      <div class="grid skills">
+        <article class="card">
+          <h3>Lenguajes</h3>
+          <div class="tags"><span>Python</span><span>R</span><span>Bash</span><span>SQL</span></div>
+        </article>
+        <article class="card">
+          <h3>Redes y sistemas</h3>
+          <div class="tags"><span>Cisco Packet Tracer</span><span>Windows Server</span><span>TCP/IP</span></div>
+        </article>
+        <article class="card">
+          <h3>Simulación y hardware</h3>
+          <div class="tags"><span>Arduino</span><span>Logisim Evolution</span></div>
+        </article>
+        <article class="card">
+          <h3>Gestión y herramientas</h3>
+          <div class="tags"><span>Google Workspace</span><span>Excel / Office avanzado</span><span>Documentación y control</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <h2><span class="hash">#</span> Proyectos</h2>
+      <div class="grid projects">
+        <article class="card project">
+          <span class="date">Ago a Nov 2026</span>
+          <h3>Kira: asistente virtual con IA y RAG</h3>
+          <p>Asistente inteligente en Python y Flask que integra la API de Google Gemini para procesamiento de lenguaje natural.</p>
+          <ul>
+            <li>Arquitectura RAG con embeddings vectoriales para consultas contextuales, memoria y análisis estadístico.</li>
+            <li>Endpoints y arquitectura modular para gestionar prompts y respuestas en tiempo real.</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>Flask</span><span>Gemini API</span><span>RAG</span></div>
+        </article>
+        <article class="card project">
+          <span class="date">Oct 2026</span>
+          <h3>Topología y servicios de red empresarial</h3>
+          <p>Diseño e implementación de una red multi-subred en Cisco Packet Tracer.</p>
+          <ul>
+            <li>Configuración de servicios DNS, HTTP, FTP y correo electrónico.</li>
+          </ul>
+          <div class="tags"><span>Cisco Packet Tracer</span><span>DNS</span><span>HTTP</span><span>FTP</span></div>
+        </article>
+        <article class="card project">
+          <span class="date">May a Jun 2026</span>
+          <h3>Modelado predictivo y análisis de datos</h3>
+          <p>Modelos de Machine Learning para analizar e interpretar datos multidimensionales.</p>
+          <ul>
+            <li>Regresión Logística, Árboles de Decisión, KNN y LDA implementados en Python y R.</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>R</span><span>Machine Learning</span></div>
+        </article>
+      </div>
+      <p class="more">Más código en <a href="https://github.com/cony026" target="_blank" rel="noopener">github.com/cony026</a></p>
+    </section>
+
+    <section id="experiencia">
+      <h2><span class="hash">#</span> Experiencia y formación</h2>
+      <div class="timeline">
+        <article class="item">
+          <span class="date">2024 a presente</span>
+          <h3>Ingeniería Civil en Informática y Telecomunicaciones</h3>
+          <p class="org">Universidad Finis Terrae, Santiago, Chile</p>
+        </article>
+        <article class="item">
+          <span class="date">2026</span>
+          <h3>Curso de formación en línea</h3>
+          <p class="org">Santander Open Academy</p>
+        </article>
+        <article class="item">
+          <span class="date">Jun 2021 a Feb 2024</span>
+          <h3>Asistente Administrativa y Gestión de Cumplimiento</h3>
+          <p class="org">Sociedad Comercial Alemar Ltda., Santiago, Chile</p>
+          <ul>
+            <li>Gestión integral y archivo de documentación laboral, carpetas de personal y contratos.</li>
+            <li>Registro y control de asistencia, turnos y cumplimiento de jornadas laborales.</li>
+            <li>Administración de agenda clínica y coordinación de horas de atención de pacientes.</li>
+            <li>Control, cuadratura de caja diaria y gestión de recaudación por prestaciones.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2><span class="hash">#</span> Contacto</h2>
+      <p class="lead">¿Quieres conversar, colaborar o tienes una oportunidad? Escríbeme.</p>
+      <div class="contact">
+        <a class="btn primary" href="mailto:constanzanavarro02@gmail.com">constanzanavarro02@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/constanza-navarro-b9b688119" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/cony026" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Constanza Navarro Andrade · Santiago, Chile</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
